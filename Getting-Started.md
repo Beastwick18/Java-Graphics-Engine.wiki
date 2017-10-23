@@ -12,7 +12,7 @@ Make sure all the required methods are declared
 ####
 It should look like this
 ####
-`
+```
     public class MyClass extends Screen {
         public void init() {
             // initialize
@@ -28,4 +28,4 @@ It should look like this
             e.start();
         }
     }
-`
+```
