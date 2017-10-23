@@ -6,8 +6,12 @@ Also make sure you have called `engine.start();`
 # Foreground
 To set the foreground, put `setForeground(color);` where color is the color of the foreground
 ####
-Note: the foreground will change if `g.setColor(color)` is called
+To set the default foreground, put `setDefaultForeground(color);` where color is the color of the default foreground
+####
+Note: the foreground will change if `g.setColor(color)` is called but not the default
 
 
 # Background
 To set the background, put `setBackground(color);`
+####
+To set the default background, put `setDefaultBackground(color);`
